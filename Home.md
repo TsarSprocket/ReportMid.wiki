@@ -1,7 +1,7 @@
 ReportMid is LoL community tool for performance analys and match-up preview.
 
-Introduction video on YouTube:
-[Draft functionality preview](https://youtu.be/ZnaOk9qRnDI)
+Current implementation status on YouTube:
+[draft functionality preview](https://youtu.be/ZnaOk9qRnDI)
 
 Preliminary draft screenshots:
 
